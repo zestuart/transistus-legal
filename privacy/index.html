@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="How Transistus handles RAW photographs, panoramas, local merge reports and your privacy choices on iPhone and iPad.">
+<title>Transistus privacy policy · Zulu Sierra</title>
+<link rel="canonical" href="https://zestuart.github.io/transistus-legal/privacy/">
+<style>
+:root{color-scheme:light dark;--paper:#fbfcfd;--text:#182d40;--muted:#475d70;--rule:#ccd9e2;--link:#065e82;--sky:#096c87;--amber:#a85c1c}
+@media(prefers-color-scheme:dark){:root{--paper:#091422;--text:#e9f2fa;--muted:#b2c4d4;--rule:#2e4358;--link:#80d9fa;--sky:#68cce3;--amber:#f2bd7c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.075rem/1.65 system-ui,sans-serif}
+main{width:min(100% - 2.5rem,44rem);margin:auto;padding:clamp(2rem,7vw,5rem) 0}
+header{border-bottom:1px solid var(--rule);padding-bottom:1.4rem}
+.brand{display:flex;gap:.75rem;align-items:center;font-size:1.25rem;font-weight:650;letter-spacing:-.03em}
+svg{width:2.5rem;height:auto;flex:none}
+h1,h2{line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.35rem,7vw,3.75rem);margin:1.7rem 0 .65rem}
+h2{font-size:1.45rem;margin:2.25rem 0 .7rem}
+p{margin:.65rem 0 1rem}
+.meta{font-size:.94rem;color:var(--muted)}
+.lead{font-size:1.22rem;line-height:1.55;margin:1.2rem 0 0}
+a{color:var(--link);text-underline-offset:.18em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+li{margin:.55rem 0}ul{padding-left:1.25rem}
+footer{border-top:1px solid var(--rule);margin-top:2.5rem}
+@media print{main{padding:0}body{font-size:11pt}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg aria-hidden="true" viewBox="0 0 48 32" fill="none" stroke="var(--sky)" stroke-width="2.2" stroke-linejoin="round">
+<path d="M2 3Q24 10 46 3V29Q24 22 2 29Z"/><path d="M3 22L14 15L21 19L31 11L45 20" stroke="var(--amber)"/><path d="M16 6V26M32 6V26"/>
+</svg>Transistus
+</div>
+<h1>Privacy policy</h1>
+<div class="meta">iPhone and iPad · Updated <time datetime="2026-12-26">2026-12-26</time></div>
+<p class="lead">Transistus stitches your photographs on your device. It does not upload your photographs, panoramas or merge reports to Zulu Sierra. You decide what to save and share.</p>
+</header>
+
+<h2>What the app accesses</h2>
+<p>Transistus reads the photographs you select in Photos or Files, including embedded previews and metadata. It uses them to show the capture order, align the frames and create a linear DNG panorama. A copy of a source file can include sensitive metadata such as its capture time or location. The app does not request access to your device’s location.</p>
+<p>The Photos picker lets you choose individual items. Importing RAW originals directly may require photo library access. Saving a panorama to Photos may require permission to add images. You can use Files without granting access to Photos.</p>
+<p>Transistus has no account system, advertising, tracking or third-party analytics. Its image-processing libraries run locally. Zulu Sierra does not sell your data. The app does not send user data to any service provider on our behalf. Any provider we engage to process app data must give it at least the same protection described here and required by Apple.</p>
+
+<h2>What stays on your device</h2>
+<p>To let you resume a session, Transistus keeps copies of the selected files, their order, your settings and the latest panorama, even after you save a copy. It can store file checksums, file locations and Photos identifiers to check file integrity and record exports. It checks available storage and memory to decide whether a merge can proceed.</p>
+<p>Merge history records technical information such as device model, operating system, timings, image dimensions, projection, memory use and storage requirements. Reports from early beta builds can also include the amount of free storage. The app keeps separate technical notes about your most recent successful panorama. Transistus marks its session and report folder for exclusion from device backups.</p>
+
+<h2>What you can share</h2>
+<p>Saving to Photos or Files creates a copy at your chosen destination. Apple or your file provider may download an original or sync a saved copy according to your settings. Those services handle their copies under their own privacy policies.</p>
+<p><strong>Share report</strong> opens the system share sheet. Review the text before sending it to a person or service. The report does not include the photos, original file paths, file checksums or private notes from your last panorama. The recipient receives the information you choose to send.</p>
+
+<h2>Your choices and deletion</h2>
+<ul>
+<li>Change or revoke photo library access in <strong>Settings → Privacy &amp; Security → Photos → Transistus</strong>. Revoking access leaves previously imported copies in place.</li>
+<li>Choose <strong>Discard session</strong> and confirm deletion to remove the working copies and local panorama. Your originals and the copies you saved to Photos or Files remain there. Delete exported files separately in the destination you chose.</li>
+<li>Merge history survives a discarded session. The next successful merge replaces the last panorama’s technical notes. To remove all app-local data, including reports, use <strong>Delete App</strong>. Offloading the app keeps its data.</li>
+</ul>
+
+<h2>Beta testing and support</h2>
+<p>If you install a beta through TestFlight, Apple automatically shares installation details, usage information and crash logs with us. Email invitations can identify you by name and email address. Feedback you choose to send may include screenshots, comments and device details such as free disk space. This is separate from the app’s merge reports. See <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight &amp; Privacy</a> for details and <a href="https://privacy.apple.com/">Apple’s data and privacy controls</a> for your options.</p>
+<p>If you contact Zulu Sierra, we receive your contact details and whatever you include in your message. We use support messages to answer your questions and investigate problems. We use TestFlight data only to diagnose issues and improve Transistus, and we do not share that data with third parties. We keep our copies only as long as needed for those purposes or to meet legal obligations. Apple controls retention in its own systems.</p>
+
+<h2>Contact</h2>
+<p>For questions, corrections or deletion requests about information you have sent us, email <a href="mailto:contact@zulusierra.co">contact@zulusierra.co</a>. We cannot remotely access or delete files held only on your device.</p>
+<footer class="meta">
+<p>GitHub Pages hosts this policy. GitHub logs visitors’ IP addresses for security. This page uses no analytics or tracking scripts. Read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+</footer>
+</main>
+</body>
+</html>
